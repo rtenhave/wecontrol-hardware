@@ -1,0 +1,934 @@
+UNITS=MM
+
+#
+#Feature attribute names
+#
+@0 .comp_mount_type
+
+#
+#Feature attribute text strings
+#
+# CMP 0
+CMP 0 57.490 -99.0 0 N R22 Resistor_SMD_R_0402_1005Metric ;0=1
+PRP Datasheet ''
+PRP Description 'Resistor 10kR 0402 1%'
+PRP MfrPN 'AC0402FR-0710KL'
+PRP Tolerance '1%'
+PRP Value 'AC0402FR-0710KL'
+PRP Value1 '10kR'
+TOP 0 56.980 -99.0 0.0 N 2 0 1
+TOP 1 58.0 -99.0 0.0 N 39 0 2
+#
+# CMP 1
+CMP 0 64.0 -85.750 180.0 N R1 Resistor_SMD_R_0402_1005Metric ;0=1
+PRP Datasheet ''
+PRP Description 'Resistor 10kR 0402 1%'
+PRP MfrPN 'AC0402FR-0710KL'
+PRP Tolerance '1%'
+PRP Value 'AC0402FR-0710KL'
+PRP Value1 '10kR'
+TOP 0 64.510 -85.750 180.0 N 43 0 1
+TOP 1 63.490 -85.750 180.0 N 2 1 2
+#
+# CMP 2
+CMP 0 70.0 -133.50 270.0 N R18 Resistor_SMD_R_0402_1005Metric ;0=1
+PRP Datasheet ''
+PRP Description 'Resistor 10kR 0402 1%'
+PRP MfrPN 'AC0402FR-0710KL'
+PRP Tolerance '1%'
+PRP Value 'AC0402FR-0710KL'
+PRP Value1 '10kR'
+TOP 0 70.0 -134.010 270.0 N 18 0 1
+TOP 1 70.0 -132.990 270.0 N 41 0 2
+#
+# CMP 3
+CMP 1 77.50 -128.0 270.0 N D1 Package_TO_SOT_SMD_SOT-23 ;0=1
+PRP Datasheet 'http://www.onsemi.com/pub/Collateral/BZX84C4V3LT3-D.PDF'
+PRP Description 'zener diode 4.3V 250mW'
+PRP MfrPN 'BZX84C4V3LT3G'
+PRP Value 'BZX84C4V3LT3G'
+TOP 0 76.550 -128.93750 270.0 N 24 0 1
+TOP 1 78.450 -128.93750 270.0 N 0 0 2
+TOP 2 77.50 -127.06250 270.0 N 25 0 3
+#
+# CMP 4
+CMP 2 94.250 -97.50 180.0 N C7 Capacitor_SMD_C_0805_2012Metric ;0=1
+PRP Datasheet 'https://www.murata.com/en-us/api/pdfdownloadapi?cate=luCeramicCapacitorsSMD&partno=GRM21BR61C106KE15%23'
+PRP Description 'capacitor ceramic 10uF 16V X5R 0805'
+PRP Material 'X5R'
+PRP MfrPN 'GRM21BR61C106KE15K'
+PRP Tolerance '10%'
+PRP Value 'GRM21BR61C106KE15K'
+PRP Value1 '10uF'
+PRP Value2 '16V'
+TOP 0 95.20 -97.50 180.0 N 3 0 1
+TOP 1 93.30 -97.50 180.0 N 22 0 2
+#
+# CMP 5
+CMP 2 56.250 -134.750 180.0 N C4 Capacitor_SMD_C_0805_2012Metric ;0=1
+PRP Datasheet 'https://www.murata.com/en-us/api/pdfdownloadapi?cate=luCeramicCapacitorsSMD&partno=GRM21BR61C106KE15%23'
+PRP Description 'capacitor ceramic 10uF 16V X5R 0805'
+PRP Material 'X5R'
+PRP MfrPN 'GRM21BR61C106KE15K'
+PRP Tolerance '10%'
+PRP Value 'GRM21BR61C106KE15K'
+PRP Value1 '10uF'
+PRP Value2 '16V'
+TOP 0 57.20 -134.750 180.0 N 3 1 1
+TOP 1 55.30 -134.750 180.0 N 22 1 2
+#
+# CMP 6
+CMP 1 57.50 -96.50 270.0 N Q7 Package_TO_SOT_SMD_SOT-23 ;0=1
+PRP Datasheet 'https://www.onsemi.com/pub/Collateral/BSS138K-D.pdf'
+PRP Description 'N-channel MOSFET 50V 0.22A'
+PRP Mfr 'ON Semiconductor'
+PRP MfrPN 'BSS138K'
+PRP Value 'BSS138K'
+TOP 0 56.550 -97.43750 270.0 N 2 2 1
+TOP 1 58.450 -97.43750 270.0 N 39 1 2
+TOP 2 57.50 -95.56250 270.0 N 38 0 3
+#
+# CMP 7
+CMP 0 86.0 -130.50 90.0 N R8 Resistor_SMD_R_0402_1005Metric ;0=1
+PRP Datasheet ''
+PRP Description 'Resistor 10kR 0402 1%'
+PRP MfrPN 'AC0402FR-0710KL'
+PRP Tolerance '1%'
+PRP Value 'AC0402FR-0710KL'
+PRP Value1 '10kR'
+TOP 0 86.0 -129.990 90.0 N 6 0 1
+TOP 1 86.0 -131.010 90.0 N 22 2 2
+#
+# CMP 8
+CMP 2 64.0 -83.50 270.0 N C1 Capacitor_SMD_C_0805_2012Metric ;0=1
+PRP Datasheet 'https://www.murata.com/en-us/api/pdfdownloadapi?cate=luCeramicCapacitorsSMD&partno=GRM21BR61C106KE15%23'
+PRP Description 'capacitor ceramic 10uF 16V X5R 0805'
+PRP Material 'X5R'
+PRP MfrPN 'GRM21BR61C106KE15K'
+PRP Tolerance '10%'
+PRP Value 'GRM21BR61C106KE15K'
+PRP Value1 '10uF'
+PRP Value2 '16V'
+TOP 0 64.0 -84.450 270.0 N 2 3 1
+TOP 1 64.0 -82.550 270.0 N 22 3 2
+#
+# CMP 9
+CMP 3 75.0 -88.040 0 N U1 RF_Module_ESP32-C6-WROOM-1 ;0=1
+PRP Datasheet 'https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf'
+PRP Description 'ESP32 WiFi PCB module'
+PRP MfrPN 'ESP32-C6-WROOM-1-N4'
+PRP Value 'ESP32-C6-WROOM-1-N4'
+TOP 0 72.2450 -87.250 90.0 N 0 1 PAD0
+TOP 1 72.2450 -88.50 90.0 N 0 2 PAD1
+TOP 2 72.250 -89.750 90.0 N 0 3 PAD2
+TOP 3 73.4950 -88.50 90.0 N 0 4 PAD3
+TOP 4 73.50 -87.250 90.0 N 0 5 PAD4
+TOP 5 73.50 -89.750 90.0 N 0 6 PAD5
+TOP 6 74.7450 -88.50 90.0 N 0 7 PAD6
+TOP 7 74.750 -87.250 90.0 N 0 8 PAD7
+TOP 8 74.750 -89.750 90.0 N 0 9 PAD8
+TOP 9 66.250 -82.780 0.0 N 22 4 1
+TOP 10 66.250 -84.050 0.0 N 2 4 2
+TOP 11 66.250 -85.320 0.0 N 43 1 3
+TOP 12 66.250 -86.590 0.0 N 9 0 4
+TOP 13 66.250 -87.860 0.0 N 10 0 5
+TOP 14 66.250 -89.130 0.0 N 11 0 6
+TOP 15 66.250 -90.40 0.0 N 62 0 7
+TOP 16 66.250 -91.670 0.0 N 53 0 8
+TOP 17 66.250 -92.940 0.0 N 54 0 9
+TOP 18 66.250 -94.210 0.0 N 46 0 10
+TOP 19 66.250 -95.480 0.0 N 55 0 11
+TOP 20 66.250 -96.750 0.0 N 56 0 12
+TOP 21 66.250 -98.020 0.0 N 14 0 13
+TOP 22 66.250 -99.290 180.0 N 15 0 14
+TOP 23 83.750 -99.290 0.0 N 47 0 15
+TOP 24 83.750 -98.020 0.0 N 44 0 16
+TOP 25 83.750 -96.750 0.0 N 45 0 17
+TOP 26 83.750 -95.480 0.0 N 59 0 18
+TOP 27 83.750 -94.210 0.0 N 60 0 19
+TOP 28 83.750 -92.940 0.0 N 61 0 20
+TOP 29 83.750 -91.670 0.0 N 39 2 21
+TOP 30 83.750 -90.40 0.0 N 0 10 22
+TOP 31 83.750 -89.130 0.0 N 57 0 23
+TOP 32 83.750 -87.860 0.0 N 12 0 24
+TOP 33 83.750 -86.590 0.0 N 13 0 25
+TOP 34 83.750 -85.320 0.0 N 8 0 26
+TOP 35 83.750 -84.050 0.0 N 58 0 27
+TOP 36 83.750 -82.780 0.0 N 22 5 28
+TOP 37 72.2450 -87.8750 270.0 N 22 6 29
+TOP 38 72.2450 -89.1250 0.0 N 22 7 29
+TOP 39 72.870 -87.250 0.0 N 22 8 29
+TOP 40 72.870 -88.50 0.0 N 22 9 29
+TOP 41 72.870 -89.750 0.0 N 22 10 29
+TOP 42 73.4950 -87.8750 0.0 N 22 11 29
+TOP 43 73.4950 -88.50 90.0 N 22 12 29
+TOP 44 73.4950 -89.1250 0.0 N 22 13 29
+TOP 45 74.120 -87.250 0.0 N 22 14 29
+TOP 46 74.120 -88.50 0.0 N 22 15 29
+TOP 47 74.120 -89.750 0.0 N 22 16 29
+TOP 48 74.7450 -87.8750 0.0 N 22 17 29
+TOP 49 74.7450 -89.1250 0.0 N 22 18 29
+#
+# CMP 10
+CMP 4 88.50 -104.50 0 N L1 Inductor_SMD_L_1206_3216Metric ;0=1
+PRP Datasheet 'https://www.we-online.de/katalog/datasheet/74279221281.pdf'
+PRP Description 'Bead 1206, 280R @ 100MHz, 3.5A'
+PRP MfrPN '74279221281'
+PRP Value '74279221281'
+PRP Value2 '280R'
+TOP 0 86.9250 -104.50 0.0 N 3 2 1
+TOP 1 90.0750 -104.50 0.0 N 48 0 2
+#
+# CMP 11
+CMP 0 69.250 -123.250 90.0 N R16 Resistor_SMD_R_0402_1005Metric ;0=1
+PRP Datasheet ''
+PRP Description 'Resistor 10kR 0402 1%'
+PRP MfrPN 'AC0402FR-0710KL'
+PRP Tolerance '1%'
+PRP Value 'AC0402FR-0710KL'
+PRP Value1 '10kR'
+TOP 0 69.250 -122.740 90.0 N 32 0 1
+TOP 1 69.250 -123.760 90.0 N 22 19 2
+#
+# CMP 12
+CMP 5 57.50 -86.0 180.0 N C14 Capacitor_SMD_C_0402_1005Metric ;0=1
+PRP Datasheet ''
+PRP Description 'capacitor ceramic 100nF 50V X7R 0402'
+PRP Material 'X7R'
+PRP MfrPN 'GRM155R71H104KE14D'
+PRP Tolerance '10%'
+PRP Value 'GRM155R71H104KE14D'
+PRP Value1 '100nF'
+PRP Value2 '50V'
+TOP 0 57.980 -86.0 180.0 N 3 3 1
+TOP 1 57.020 -86.0 180.0 N 22 20 2
+#
+# CMP 13
+CMP 0 86.0 -99.250 0 N R3 Resistor_SMD_R_0402_1005Metric ;0=1
+PRP Datasheet ''
+PRP Description 'Resistor 10kR 0402 1%'
+PRP MfrPN 'AC0402FR-0710KL'
+PRP Tolerance '1%'
+PRP Value 'AC0402FR-0710KL'
+PRP Value1 '10kR'
+TOP 0 85.490 -99.250 0.0 N 47 1 1
+TOP 1 86.510 -99.250 0.0 N 2 5 2
+#
+# CMP 14
+CMP 6 82.484493 -118.740814 90.0 N D2 Package_TO_SOT_SMD_SOT-23 ;0=1
+PRP Datasheet 'http://www.onsemi.com/pub/Collateral/BZX84C13LT1-D.PDF'
+PRP Description 'zener diode 13V 250mW'
+PRP MfrPN 'BZX84C13LT1G'
+PRP Value 'BZX84C13LT1G'
+TOP 0 83.434493 -117.803314 90.0 N 24 1 1
+TOP 1 81.534493 -117.803314 90.0 N 0 11 2
+TOP 2 82.484493 -119.678314 90.0 N 26 0 3
+#
+# CMP 15
+CMP 0 86.0 -128.0 270.0 N R9 Resistor_SMD_R_0402_1005Metric ;0=1
+PRP Datasheet ''
+PRP Description 'Resistor 10kR 0402 1%'
+PRP MfrPN 'AC0402FR-0710KL'
+PRP Tolerance '1%'
+PRP Value 'AC0402FR-0710KL'
+PRP Value1 '10kR'
+TOP 0 86.0 -128.510 270.0 N 7 0 1
+TOP 1 86.0 -127.490 270.0 N 22 21 2
+#
+# CMP 16
+CMP 0 70.0 -131.50 270.0 N R17 Resistor_SMD_R_0402_1005Metric ;0=1
+PRP Datasheet ''
+PRP Description 'Resistor 10kR 0402 1%'
+PRP MfrPN 'AC0402FR-0710KL'
+PRP Tolerance '1%'
+PRP Value 'AC0402FR-0710KL'
+PRP Value1 '10kR'
+TOP 0 70.0 -132.010 270.0 N 41 1 1
+TOP 1 70.0 -130.990 270.0 N 32 1 2
+#
+# CMP 17
+CMP 7 80.0 -142.50 270.0 N J4 connector_WAGO_2060-452_998-404_1x02_P4.00mm_SMD ;0=1
+PRP Datasheet 'https://www.farnell.com/datasheets/2646176.pdf'
+PRP Description 'SMD PCB terminal block; Push-button; 0.75 mm2; 2 circuits'
+PRP Mfr 'WAGO'
+PRP MfrPN '2060-452/998-404'
+PRP Value '2060-452_998-404'
+TOP 0 78.0 -146.50 270.0 N 16 0 1
+TOP 1 78.0 -137.250 270.0 N 16 1 1
+TOP 2 82.0 -146.50 270.0 N 17 0 2
+TOP 3 82.0 -137.250 270.0 N 17 1 2
+#
+# CMP 18
+CMP 8 94.0 -112.0 270.0 N U3 Converter_DCDC_Converter_DCDC_Murata_NXExSxxxxMC_SMD ;0=1
+PRP Datasheet 'https://www.murata.com/products/productdata/8807031865374/kdc-nxe1.pdf?1583754813000'
+PRP Description 'DC/DC converter 5V/5V 1W 3kV isolation'
+PRP MfrPN 'NXE1S0505MC-R7'
+PRP Value 'NXE1S0505MC-R7'
+TOP 0 88.920 -116.70 270.0 N 22 22 1
+TOP 1 91.460 -116.70 270.0 N 48 1 3
+TOP 2 96.540 -116.70 270.0 N 23 0 7
+TOP 3 96.540 -107.30 270.0 N 4 0 8
+TOP 4 88.920 -107.30 270.0 N 0 12 14
+#
+# CMP 19
+CMP 9 56.250 -109.0 0 N C10 Capacitor_SMD_C_1206_3216Metric ;0=1
+PRP Datasheet ''
+PRP Description 'capacitor ceramic 10uF 35V X7R 1206'
+PRP Material 'X7R'
+PRP MfrPN 'C3216X7R1V106K160AC'
+PRP Tolerance '10%'
+PRP Value 'C3216X7R1V106K160AC'
+PRP Value1 '10uF'
+PRP Value2 '35V'
+TOP 0 54.7750 -109.0 0.0 N 1 0 1
+TOP 1 57.7250 -109.0 0.0 N 22 23 2
+#
+# CMP 20
+CMP 0 86.0 -96.750 180.0 N R7 Resistor_SMD_R_0402_1005Metric ;0=1
+PRP Datasheet ''
+PRP Description 'Resistor 0R 0402'
+PRP MfrPN 'AC0402FR-070RL'
+PRP Value 'AC0402FR-070RL'
+PRP Value1 '0R'
+TOP 0 86.510 -96.750 180.0 N 7 1 1
+TOP 1 85.490 -96.750 180.0 N 45 1 2
+#
+# CMP 21
+CMP 10 54.250 -83.750 0 N F5 Fiducial_Fiducial_1mm_Mask2mm ;0=1
+PRP Datasheet ''
+PRP Description 'Fiducial 1mm diameter 2mm mask diameter'
+PRP Value 'FIDUCIAL'
+TOP 0 54.250 -83.750 0.0 N 0 13 PAD0
+#
+# CMP 22
+CMP 0 64.0 -94.250 180.0 N R2 Resistor_SMD_R_0402_1005Metric ;0=1
+PRP Datasheet ''
+PRP Description 'Resistor 10kR 0402 1%'
+PRP MfrPN 'AC0402FR-0710KL'
+PRP Tolerance '1%'
+PRP Value 'AC0402FR-0710KL'
+PRP Value1 '10kR'
+TOP 0 64.510 -94.250 180.0 N 46 1 1
+TOP 1 63.490 -94.250 180.0 N 2 6 2
+#
+# CMP 23
+CMP 11 71.250 -128.0 90.0 N R26 Resistor_SMD_R_1206_3216Metric ;0=1
+PRP Datasheet 'https://www.seielect.com/catalog/sei-rmcf_rmcp.pdf'
+PRP Description 'Resistor 100R 1206 1%'
+PRP Mfr 'Stackpole Electronics'
+PRP MfrPN 'RMCF1206FT100R'
+PRP Tolerance '1%'
+PRP Value 'RMCF1206FT100R'
+PRP Value1 '100R'
+TOP 0 71.250 -126.53750 90.0 N 1 1 1
+TOP 1 71.250 -129.46250 90.0 N 37 0 2
+#
+# CMP 24
+CMP 12 92.50 -128.0 0 N U9 Package_SO_SOIC-16W_7.5x10.3mm_P1.27mm ;0=1
+PRP Datasheet 'https://www.ti.com/lit/ds/symlink/iso1500.pdf?ts=1794416771915&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252Fde-de%252FISO1500'
+PRP Description 'RS485 transceiver 1Mbps isolated 3kV'
+PRP MfrPN 'ISO1500DBQR'
+PRP Value 'ISO1500DBQR'
+TOP 0 87.850 -123.5550 0.0 N 2 7 1
+TOP 1 87.850 -124.8250 0.0 N 22 24 2
+TOP 2 87.850 -126.0950 0.0 N 12 1 3
+TOP 3 87.850 -127.3650 0.0 N 7 2 4
+TOP 4 87.850 -128.6350 0.0 N 6 1 5
+TOP 5 87.850 -129.9050 0.0 N 13 1 6
+TOP 6 87.850 -131.1750 0.0 N 0 14 7
+TOP 7 87.850 -132.4450 0.0 N 22 25 8
+TOP 8 97.150 -132.4450 0.0 N 23 1 9
+TOP 9 97.150 -131.1750 0.0 N 4 1 10
+TOP 10 97.150 -129.9050 0.0 N 0 15 11
+TOP 11 97.150 -128.6350 0.0 N 20 0 12
+TOP 12 97.150 -127.3650 0.0 N 21 0 13
+TOP 13 97.150 -126.0950 0.0 N 0 16 14
+TOP 14 97.150 -124.8250 0.0 N 23 2 15
+TOP 15 97.150 -123.5550 0.0 N 4 2 16
+#
+# CMP 25
+CMP 13 75.0 -103.50 0 N SW1 Button_Switch_SMD_SW_Push_1P1T_NO_Vertical_Wuerth_434133025816 ;0=1
+PRP Datasheet 'https://www.we-online.com/katalog/datasheet/434133025816.pdf'
+PRP Description 'Push button switch'
+PRP MfrPN '434133025816'
+PRP Value '434133025816'
+TOP 0 72.9250 -102.4250 0.0 N 22 26 1
+TOP 1 77.0750 -102.4250 0.0 N 22 27 1
+TOP 2 72.9250 -104.5750 0.0 N 47 2 2
+TOP 3 77.050 -104.5750 0.0 N 47 3 2
+#
+# CMP 26
+CMP 0 64.0 -86.750 180.0 N R10 Resistor_SMD_R_0402_1005Metric ;0=1
+PRP Datasheet ''
+PRP Description 'Resistor 10kR 0402 1%'
+PRP MfrPN 'AC0402FR-0710KL'
+PRP Tolerance '1%'
+PRP Value 'AC0402FR-0710KL'
+PRP Value1 '10kR'
+TOP 0 64.510 -86.750 180.0 N 9 1 1
+TOP 1 63.490 -86.750 180.0 N 22 28 2
+#
+# CMP 27
+CMP 11 67.50 -123.250 90.0 N R20 Resistor_SMD_R_1206_3216Metric ;0=1
+PRP Datasheet ''
+PRP Description 'Resistor 1kR 1206 1%'
+PRP Mfr 'Stackpole Electronics'
+PRP MfrPN 'RMCF1206FT1K00'
+PRP Tolerance '1%'
+PRP Value 'RMCF1206FT1K00'
+PRP Value1 '1kR'
+TOP 0 67.50 -121.78750 90.0 N 11 1 1
+TOP 1 67.50 -124.71250 90.0 N 22 29 2
+#
+# CMP 28
+CMP 4 56.250 -137.0 0 N L2 Inductor_SMD_L_1206_3216Metric ;0=1
+PRP Datasheet 'https://www.we-online.de/katalog/datasheet/74279221281.pdf'
+PRP Description 'Bead 1206, 280R @ 100MHz, 3.5A'
+PRP MfrPN '74279221281'
+PRP Value '74279221281'
+PRP Value2 '280R'
+TOP 0 54.6750 -137.0 0.0 N 5 0 1
+TOP 1 57.8250 -137.0 0.0 N 3 4 2
+#
+# CMP 29
+CMP 1 77.50 -123.250 270.0 N Q1 Package_TO_SOT_SMD_SOT-23 ;0=1
+PRP Datasheet 'https://diotec.com/request/datasheet/bc856.pdf'
+PRP Description '0.1A Ic, 45V Vce, PNP Transistor, SOT-23'
+PRP Mfr 'Diotec'
+PRP MfrPN 'BC857B'
+PRP Value 'BC857B'
+TOP 0 76.550 -124.18750 270.0 N 26 1 1
+TOP 1 78.450 -124.18750 270.0 N 28 0 2
+TOP 2 77.50 -122.31250 270.0 N 27 0 3
+#
+# CMP 30
+CMP 11 81.250 -128.0 270.0 N R14 Resistor_SMD_R_1206_3216Metric ;0=1
+PRP Datasheet ''
+PRP Description 'Resistor 220R 1206 1%'
+PRP Mfr 'Stackpole Electronics'
+PRP MfrPN 'RMCF1206FT220R'
+PRP Tolerance '1%'
+PRP Value 'RMCF1206FT220R'
+PRP Value1 '220R'
+TOP 0 81.250 -129.46250 270.0 N 27 1 1
+TOP 1 81.250 -126.53750 270.0 N 40 0 2
+#
+# CMP 31
+CMP 14 77.50 -111.750 90.0 N U4 Package_SO_SO-4_4.4x2.3mm_P1.27mm ;0=1
+PRP Datasheet 'https://www.onsemi.com/download/data-sheet/pdf/fodm214-d.pdf'
+PRP Description 'Optocoupler CTR=80%-160%'
+PRP MfrPN 'FODM217A'
+PRP Value 'FODM217A'
+TOP 0 78.1350 -108.60 90.0 N 42 0 1
+TOP 1 76.8650 -108.60 90.0 N 22 30 2
+TOP 2 76.8650 -114.90 90.0 N 25 1 3
+TOP 3 78.1350 -114.90 90.0 N 26 2 4
+#
+# CMP 32
+CMP 0 55.250 -116.750 180.0 N R25 Resistor_SMD_R_0402_1005Metric ;0=1
+PRP Datasheet ''
+PRP Description 'Resistor 10kR 0402 1%'
+PRP MfrPN 'AC0402FR-0710KL'
+PRP Tolerance '1%'
+PRP Value 'AC0402FR-0710KL'
+PRP Value1 '10kR'
+TOP 0 55.760 -116.750 180.0 N 50 0 1
+TOP 1 54.740 -116.750 180.0 N 22 31 2
+#
+# CMP 33
+CMP 0 52.0 -141.50 0 N R4 Resistor_SMD_R_0402_1005Metric ;0=1
+PRP Datasheet ''
+PRP Description 'Resistor 5.1kR 0402 1%'
+PRP MfrPN 'AC0402FR-075K1L'
+PRP Tolerance '1%'
+PRP Value 'AC0402FR-075K1L'
+PRP Value1 '5.1kR'
+TOP 0 51.490 -141.50 0.0 N 22 32 1
+TOP 1 52.510 -141.50 0.0 N 30 0 2
+#
+# CMP 34
+CMP 7 70.0 -142.50 270.0 N J1 connector_WAGO_2060-452_998-404_1x02_P4.00mm_SMD ;0=1
+PRP Datasheet 'https://www.farnell.com/datasheets/2646176.pdf'
+PRP Description 'SMD PCB terminal block; Push-button; 0.75 mm2; 2 circuits'
+PRP Mfr 'WAGO'
+PRP MfrPN '2060-452/998-404'
+PRP Value '2060-452_998-404'
+TOP 0 68.0 -146.50 270.0 N 18 1 1
+TOP 1 68.0 -137.250 270.0 N 18 2 1
+TOP 2 72.0 -146.50 270.0 N 22 33 2
+TOP 3 72.0 -137.250 270.0 N 22 34 2
+#
+# CMP 35
+CMP 5 99.0 -132.0 90.0 N C15 Capacitor_SMD_C_0402_1005Metric ;0=1
+PRP Datasheet ''
+PRP Description 'capacitor ceramic 100nF 50V X7R 0402'
+PRP Material 'X7R'
+PRP MfrPN 'GRM155R71H104KE14D'
+PRP Tolerance '10%'
+PRP Value 'GRM155R71H104KE14D'
+PRP Value1 '100nF'
+PRP Value2 '50V'
+TOP 0 99.0 -131.520 90.0 N 4 3 1
+TOP 1 99.0 -132.480 90.0 N 23 3 2
+#
+# CMP 36
+CMP 1 77.50 -132.50 90.0 N D5 Package_TO_SOT_SMD_SOT-23 ;0=1
+PRP Datasheet 'http://www.onsemi.com/pub/Collateral/BAV99LT1-D.PDF'
+PRP Description '100V 215mA'
+PRP MfrPN 'BAV99LT1G'
+PRP Value 'BAV99LT1G'
+TOP 0 78.450 -131.56250 90.0 N 24 2 1
+TOP 1 76.550 -131.56250 90.0 N 28 1 2
+TOP 2 77.50 -133.43750 90.0 N 16 2 3
+#
+# CMP 37
+CMP 2 56.250 -125.50 0 N C8 Capacitor_SMD_C_0805_2012Metric ;0=1
+PRP Datasheet 'https://www.murata.com/en-us/api/pdfdownloadapi?cate=luCeramicCapacitorsSMD&partno=GRM21BR61C106KE15%23'
+PRP Description 'capacitor ceramic 10uF 16V X5R 0805'
+PRP Material 'X5R'
+PRP MfrPN 'GRM21BR61C106KE15K'
+PRP Tolerance '10%'
+PRP Value 'GRM21BR61C106KE15K'
+PRP Value1 '10uF'
+PRP Value2 '16V'
+TOP 0 55.30 -125.50 0.0 N 49 0 1
+TOP 1 57.20 -125.50 0.0 N 22 35 2
+#
+# CMP 38
+CMP 1 82.50 -132.50 90.0 N D4 Package_TO_SOT_SMD_SOT-23 ;0=1
+PRP Datasheet 'http://www.onsemi.com/pub/Collateral/BAV99LT1-D.PDF'
+PRP Description '100V 215mA'
+PRP MfrPN 'BAV99LT1G'
+PRP Value 'BAV99LT1G'
+TOP 0 83.450 -131.56250 90.0 N 24 3 1
+TOP 1 81.550 -131.56250 90.0 N 28 2 2
+TOP 2 82.50 -133.43750 90.0 N 17 2 3
+#
+# CMP 39
+CMP 9 56.250 -114.0 180.0 N C9 Capacitor_SMD_C_1206_3216Metric ;0=1
+PRP Datasheet ''
+PRP Description 'capacitor ceramic 10uF 35V X7R 1206'
+PRP Material 'X7R'
+PRP MfrPN 'C3216X7R1V106K160AC'
+PRP Tolerance '10%'
+PRP Value 'C3216X7R1V106K160AC'
+PRP Value1 '10uF'
+PRP Value2 '35V'
+TOP 0 57.7250 -114.0 180.0 N 19 0 1
+TOP 1 54.7750 -114.0 180.0 N 22 36 2
+#
+# CMP 40
+CMP 15 92.50 -144.750 0 N J5 Connector_JST_JST_PH_S3B-PH-SM4-TB_1x03-1MP_P2.00mm_Horizontal ;0=1
+PRP Datasheet 'https://www.jst-mfg.com/product/pdf/eng/ePH.pdf'
+PRP Description 'JST-PH connector horizontal 1x03p SMD'
+PRP MfrPN 'S3B-PH-SM4-TB(LF)(SN)'
+PRP Value 'S3B-PH-SM4-TB(LF)(SN)'
+TOP 0 90.50 -141.90 0.0 N 20 1 1
+TOP 1 92.50 -141.90 0.0 N 23 4 2
+TOP 2 94.50 -141.90 0.0 N 21 1 3
+TOP 3 88.150 -147.650 0.0 N 23 5 MP
+TOP 4 96.850 -147.650 0.0 N 23 6 MP
+#
+# CMP 41
+CMP 11 77.50 -118.750 270.0 N R12 Resistor_SMD_R_1206_3216Metric ;0=1
+PRP Datasheet ''
+PRP Description 'Resistor 330R 1206 1%'
+PRP Mfr 'Stackpole Electronics'
+PRP MfrPN 'RMCF1206FT330R'
+PRP Tolerance '1%'
+PRP Value 'RMCF1206FT330R'
+PRP Value1 '330R'
+TOP 0 77.50 -120.21250 270.0 N 28 3 1
+TOP 1 77.50 -117.28750 270.0 N 26 3 2
+#
+# CMP 42
+CMP 4 56.250 -129.0 270.0 N L5 Inductor_SMD_L_1206_3216Metric ;0=1
+PRP Datasheet 'https://www.we-online.de/katalog/datasheet/74279221281.pdf'
+PRP Description 'Bead 1206, 280R @ 100MHz, 3.5A'
+PRP MfrPN '74279221281'
+PRP Value '74279221281'
+PRP Value2 '280R'
+TOP 0 56.250 -130.5750 270.0 N 3 5 1
+TOP 1 56.250 -127.4250 270.0 N 49 1 2
+#
+# CMP 43
+CMP 0 72.50 -116.250 0 N R19 Resistor_SMD_R_0402_1005Metric ;0=1
+PRP Datasheet ''
+PRP Description 'Resistor 4.7kR 0402 1%'
+PRP MfrPN 'RMCF0402FT4K70'
+PRP Tolerance '1%'
+PRP Value 'RMCF0402FT4K70'
+PRP Value1 '4.7kR'
+TOP 0 71.990 -116.250 0.0 N 34 0 1
+TOP 1 73.010 -116.250 0.0 N 10 1 2
+#
+# CMP 44
+CMP 14 82.50 -111.750 270.0 N U5 Package_SO_SO-4_4.4x2.3mm_P1.27mm ;0=1
+PRP Datasheet 'https://www.onsemi.com/download/data-sheet/pdf/fodm214-d.pdf'
+PRP Description 'Optocoupler CTR=80%-160%'
+PRP MfrPN 'FODM217A'
+PRP Value 'FODM217A'
+TOP 0 81.8650 -114.90 270.0 N 40 1 1
+TOP 1 83.1350 -114.90 270.0 N 24 4 2
+TOP 2 83.1350 -108.60 270.0 N 9 2 3
+TOP 3 81.8650 -108.60 270.0 N 2 8 4
+#
+# CMP 45
+CMP 11 83.750 -128.0 90.0 N R15 Resistor_SMD_R_1206_3216Metric ;0=1
+PRP Datasheet 'https://www.seielect.com/catalog/sei-rmcf_rmcp.pdf'
+PRP Description 'Resistor 100R 1206 1%'
+PRP Mfr 'Stackpole Electronics'
+PRP MfrPN 'RMCF1206FT100R'
+PRP Tolerance '1%'
+PRP Value 'RMCF1206FT100R'
+PRP Value1 '100R'
+TOP 0 83.750 -126.53750 90.0 N 40 2 1
+TOP 1 83.750 -129.46250 90.0 N 24 5 2
+#
+# CMP 46
+CMP 11 67.50 -128.0 270.0 N R11 Resistor_SMD_R_1206_3216Metric ;0=1
+PRP Datasheet ''
+PRP Description 'Resistor 330R 1206 1%'
+PRP Mfr 'Stackpole Electronics'
+PRP MfrPN 'RMCF1206FT330R'
+PRP Tolerance '1%'
+PRP Value 'RMCF1206FT330R'
+PRP Value1 '330R'
+TOP 0 67.50 -129.46250 270.0 N 36 0 1
+TOP 1 67.50 -126.53750 270.0 N 22 37 2
+#
+# CMP 47
+CMP 1 72.50 -123.250 90.0 N Q4 Package_TO_SOT_SMD_SOT-23 ;0=1
+PRP Datasheet 'https://diotec.com/request/datasheet/bc856.pdf'
+PRP Description '0.1A Ic, 45V Vce, PNP Transistor, SOT-23'
+PRP Mfr 'Diotec'
+PRP MfrPN 'BC857B'
+PRP Value 'BC857B'
+TOP 0 73.450 -122.31250 90.0 N 33 0 1
+TOP 1 71.550 -122.31250 90.0 N 1 2 2
+TOP 2 72.50 -124.18750 90.0 N 35 0 3
+#
+# CMP 48
+CMP 10 52.0 -139.50 0 N F1 Fiducial_Fiducial_1mm_Mask2mm ;0=1
+PRP Datasheet ''
+PRP Description 'Fiducial 1mm diameter 2mm mask diameter'
+PRP Value 'FIDUCIAL'
+TOP 0 52.0 -139.50 0.0 N 0 17 PAD0
+#
+# CMP 49
+CMP 16 92.50 -90.0 270.0 N U2 Package_TO_SOT_SMD_TO-252-2 ;0=1
+PRP Datasheet 'https://www.ti.com/lit/ds/symlink/lp38692.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1642600424570'
+PRP Description 'Linear regulator 3.3V 1A low dropout'
+PRP Mfr 'Texas Instruments'
+PRP MfrPN 'LP38690DTX-3.3/NOPB'
+PRP Value 'LP38690DTX-3.3'
+TOP 0 90.9750 -90.4150 270.0 N 0 18 PAD0
+TOP 1 94.0250 -90.4150 270.0 N 0 19 PAD1
+TOP 2 90.9750 -87.0650 270.0 N 0 20 PAD2
+TOP 3 94.0250 -87.0650 270.0 N 0 21 PAD3
+TOP 4 90.220 -95.040 270.0 N 2 9 1
+TOP 5 92.50 -88.740 270.0 N 22 38 2
+TOP 6 94.780 -95.040 270.0 N 3 6 3
+#
+# CMP 50
+CMP 1 67.50 -132.50 90.0 N Q5 Package_TO_SOT_SMD_SOT-23 ;0=1
+PRP Datasheet 'https://diotec.com/request/datasheet/bc856.pdf'
+PRP Description '0.1A Ic, 45V Vce, PNP Transistor, SOT-23'
+PRP Mfr 'Diotec'
+PRP MfrPN 'BC857B'
+PRP Value 'BC857B'
+TOP 0 68.450 -131.56250 90.0 N 36 1 1
+TOP 1 66.550 -131.56250 90.0 N 37 1 2
+TOP 2 67.50 -133.43750 90.0 N 18 3 3
+#
+# CMP 51
+CMP 11 73.750 -128.0 270.0 N R13 Resistor_SMD_R_1206_3216Metric ;0=1
+PRP Datasheet 'https://www.seielect.com/catalog/sei-rmcf_rmcp.pdf'
+PRP Description 'Resistor 39R 1206 1%'
+PRP Mfr 'Stackpole Electronics'
+PRP MfrPN 'RMCF1206FT39R'
+PRP Tolerance '1%'
+PRP Value 'RMCF1206FT39R'
+PRP Value1 '39R'
+TOP 0 73.750 -129.46250 270.0 N 37 2 1
+TOP 1 73.750 -126.53750 270.0 N 35 1 2
+#
+# CMP 52
+CMP 4 56.250 -111.50 180.0 N L4 Inductor_SMD_L_1206_3216Metric ;0=1
+PRP Datasheet 'https://www.we-online.de/katalog/datasheet/74279221281.pdf'
+PRP Description 'Bead 1206, 280R @ 100MHz, 3.5A'
+PRP MfrPN '74279221281'
+PRP Value '74279221281'
+PRP Value2 '280R'
+TOP 0 57.8250 -111.50 180.0 N 19 1 1
+TOP 1 54.6750 -111.50 180.0 N 1 3 2
+#
+# CMP 53
+CMP 17 59.750 -119.0 90.0 N D6 Diode_SMD_D_SOD-123 ;0=1
+PRP Datasheet 'https://www.onsemi.com/pub/Collateral/MBR0540T1-D.PDF'
+PRP Description 'Diode simple'
+PRP MfrPN 'MBR0540T3G'
+PRP Value 'MBR0540T3G'
+TOP 0 59.750 -117.350 90.0 N 19 2 1
+TOP 1 59.750 -120.650 90.0 N 29 0 2
+#
+# CMP 54
+CMP 0 60.50 -141.50 180.0 N R5 Resistor_SMD_R_0402_1005Metric ;0=1
+PRP Datasheet ''
+PRP Description 'Resistor 5.1kR 0402 1%'
+PRP MfrPN 'AC0402FR-075K1L'
+PRP Tolerance '1%'
+PRP Value 'AC0402FR-075K1L'
+PRP Value1 '5.1kR'
+TOP 0 61.010 -141.50 180.0 N 22 39 1
+TOP 1 59.990 -141.50 180.0 N 31 0 2
+#
+# CMP 55
+CMP 2 97.50 -104.50 0 N C3 Capacitor_SMD_C_0805_2012Metric ;0=1
+PRP Datasheet 'https://www.murata.com/en-us/api/pdfdownloadapi?cate=luCeramicCapacitorsSMD&partno=GRM21BR61C106KE15%23'
+PRP Description 'capacitor ceramic 10uF 16V X5R 0805'
+PRP Material 'X5R'
+PRP MfrPN 'GRM21BR61C106KE15K'
+PRP Tolerance '10%'
+PRP Value 'GRM21BR61C106KE15K'
+PRP Value1 '10uF'
+PRP Value2 '16V'
+TOP 0 96.550 -104.50 0.0 N 4 4 1
+TOP 1 98.450 -104.50 0.0 N 23 7 2
+#
+# CMP 56
+CMP 18 56.250 -122.50 0 N L3 Inductor_SMD_L_Taiyo-Yuden_NR-30xx ;0=1
+PRP Datasheet 'https://www.yuden.co.jp/productdata/catalog/wound04_e.pdf'
+PRP Description 'Inductor L=22uH 20% DCR=624mR'
+PRP MfrPN 'NRS3015T220MNGH'
+PRP Tolerance '20%'
+PRP Value 'NRS3015T220MNGH'
+PRP Value1 '22uH'
+TOP 0 55.150 -122.50 0.0 N 49 2 1
+TOP 1 57.350 -122.50 0.0 N 29 1 2
+#
+# CMP 57
+CMP 2 90.750 -97.50 0 N C6 Capacitor_SMD_C_0805_2012Metric ;0=1
+PRP Datasheet 'https://www.murata.com/en-us/api/pdfdownloadapi?cate=luCeramicCapacitorsSMD&partno=GRM21BR61C106KE15%23'
+PRP Description 'capacitor ceramic 10uF 16V X5R 0805'
+PRP Material 'X5R'
+PRP MfrPN 'GRM21BR61C106KE15K'
+PRP Tolerance '10%'
+PRP Value 'GRM21BR61C106KE15K'
+PRP Value1 '10uF'
+PRP Value2 '16V'
+TOP 0 89.80 -97.50 0.0 N 2 10 1
+TOP 1 91.70 -97.50 0.0 N 22 40 2
+#
+# CMP 58
+CMP 10 97.50 -134.750 0 N F3 Fiducial_Fiducial_1mm_Mask2mm ;0=1
+PRP Datasheet ''
+PRP Description 'Fiducial 1mm diameter 2mm mask diameter'
+PRP Value 'FIDUCIAL'
+TOP 0 97.50 -134.750 0.0 N 0 22 PAD0
+#
+# CMP 59
+CMP 1 82.50 -123.250 90.0 N D3 Package_TO_SOT_SMD_SOT-23 ;0=1
+PRP Datasheet 'https://www.onsemi.com/pdf/datasheet/bzx84c2v4lt1-d.pdf'
+PRP Description 'zener diode 4.7V 250mW'
+PRP MfrPN 'BZX84C4V7LT3G'
+PRP Value 'BZX84C4V7LT3G'
+TOP 0 83.450 -122.31250 90.0 N 24 6 1
+TOP 1 81.550 -122.31250 90.0 N 0 23 2
+TOP 2 82.50 -124.18750 90.0 N 27 2 3
+#
+# CMP 60
+CMP 5 57.250 -115.750 180.0 N C11 Capacitor_SMD_C_0402_1005Metric ;0=1
+PRP Datasheet ''
+PRP Description 'capacitor ceramic 22pF 50V NP0 0402'
+PRP Material 'NP0'
+PRP Mfr 'Murata'
+PRP MfrPN 'GRM1555C1H220JA01D'
+PRP Tolerance '5%'
+PRP Value 'GRM1555C1H220JA01D'
+PRP Value1 '22pF'
+PRP Value2 '50V'
+TOP 0 57.730 -115.750 180.0 N 19 3 1
+TOP 1 56.770 -115.750 180.0 N 50 1 2
+#
+# CMP 61
+CMP 0 57.250 -116.750 180.0 N R24 Resistor_SMD_R_0402_1005Metric ;0=1
+PRP Datasheet ''
+PRP Description 'Resistor 10kR 0402 1%'
+PRP MfrPN 'AC0402FR-0710KL'
+PRP Tolerance '1%'
+PRP Value 'AC0402FR-0710KL'
+PRP Value1 '10kR'
+TOP 0 57.760 -116.750 180.0 N 19 4 1
+TOP 1 56.740 -116.750 180.0 N 50 2 2
+#
+# CMP 62
+CMP 1 72.50 -132.50 270.0 N Q6 Package_TO_SOT_SMD_SOT-23 ;0=1
+PRP Datasheet 'https://diotec.com/request/datasheet/bc856.pdf'
+PRP Description '0.1A Ic, 45V Vce, PNP Transistor, SOT-23'
+PRP Mfr 'Diotec'
+PRP MfrPN 'BC857B'
+PRP Value 'BC857B'
+TOP 0 71.550 -133.43750 270.0 N 37 3 1
+TOP 1 73.450 -133.43750 270.0 N 1 4 2
+TOP 2 72.50 -131.56250 270.0 N 36 2 3
+#
+# CMP 63
+CMP 19 57.50 -90.0 90.0 N U8 LED_SMD_LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm ;0=1
+PRP Datasheet 'https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf'
+PRP Description 'RGB LED'
+PRP MfrPN 'WS2812B'
+PRP Value 'WS2812B'
+TOP 0 59.150 -87.550 90.0 N 3 7 1
+TOP 1 55.850 -87.550 90.0 N 63 0 2
+TOP 2 55.850 -92.450 90.0 N 22 41 3
+TOP 3 59.150 -92.450 90.0 N 38 1 4
+#
+# CMP 64
+CMP 1 72.50 -118.750 90.0 N Q3 Package_TO_SOT_SMD_SOT-23 ;0=1
+PRP Datasheet 'https://diotec.com/request/datasheet/bc846.pdf'
+PRP Description '0.1A Ic, 45V Vce, NPN Transistor, SOT-23'
+PRP Mfr 'ON Semiconductor'
+PRP MfrPN 'BC847C'
+PRP Value 'BC847C'
+TOP 0 73.450 -117.81250 90.0 N 2 11 1
+TOP 1 71.550 -117.81250 90.0 N 34 1 2
+TOP 2 72.50 -119.68750 90.0 N 33 1 3
+#
+# CMP 65
+CMP 0 57.50 -94.0 0 N R21 Resistor_SMD_R_0402_1005Metric ;0=1
+PRP Datasheet ''
+PRP Description 'Resistor 1kR 0402 1%'
+PRP MfrPN 'AC0402FR-071KL'
+PRP Tolerance '1%'
+PRP Value 'AC0402FR-071KL'
+PRP Value1 '1kR'
+TOP 0 56.990 -94.0 0.0 N 3 8 1
+TOP 1 58.010 -94.0 0.0 N 38 2 2
+#
+# CMP 66
+CMP 20 56.250 -147.0 0 N J2 Connector_USB_USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal ;0=1
+PRP Datasheet 'https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5492/USB4105.pdf'
+PRP Description 'USB Type-C Receptacle connector'
+PRP Mfr 'GCT'
+PRP MfrPN 'USB4105-GF-A'
+PRP Value 'USB4105-GF-A'
+TOP 0 53.360 -144.3950 0.0 N 0 24 NPTH0
+TOP 1 59.140 -144.3950 0.0 N 0 25 NPTH1
+TOP 2 53.050 -143.320 0.0 N 22 42 A1
+TOP 3 53.850 -143.320 0.0 N 5 1 A4
+TOP 4 55.0 -143.320 0.0 N 30 1 A5
+TOP 5 56.0 -143.320 0.0 N 15 1 A6
+TOP 6 56.50 -143.320 0.0 N 14 1 A7
+TOP 7 57.50 -143.320 0.0 N 51 0 A8
+TOP 8 58.650 -143.320 0.0 N 5 2 A9
+TOP 9 59.450 -143.320 0.0 N 22 43 A12
+TOP 10 59.450 -143.320 0.0 N 22 44 B1
+TOP 11 58.650 -143.320 0.0 N 5 3 B4
+TOP 12 58.0 -143.320 0.0 N 31 1 B5
+TOP 13 57.0 -143.320 0.0 N 15 2 B6
+TOP 14 55.50 -143.320 0.0 N 14 2 B7
+TOP 15 54.50 -143.320 0.0 N 52 0 B8
+TOP 16 53.850 -143.320 0.0 N 5 4 B9
+TOP 17 53.050 -143.320 0.0 N 22 45 B12
+TOP 18 51.930 -143.8950 0.0 N 22 46 SH
+TOP 19 51.930 -148.0750 0.0 N 22 47 SH
+TOP 20 60.570 -143.8950 0.0 N 22 48 SH
+TOP 21 60.570 -148.0750 0.0 N 22 49 SH
+#
+# CMP 67
+CMP 5 86.0 -124.0 90.0 N C12 Capacitor_SMD_C_0402_1005Metric ;0=1
+PRP Datasheet ''
+PRP Description 'capacitor ceramic 100nF 50V X7R 0402'
+PRP Material 'X7R'
+PRP MfrPN 'GRM155R71H104KE14D'
+PRP Tolerance '10%'
+PRP Value 'GRM155R71H104KE14D'
+PRP Value1 '100nF'
+PRP Value2 '50V'
+TOP 0 86.0 -123.520 90.0 N 2 12 1
+TOP 1 86.0 -124.480 90.0 N 22 50 2
+#
+# CMP 68
+CMP 1 67.50 -118.50 90.0 N Q2 Package_TO_SOT_SMD_SOT-23 ;0=1
+PRP Datasheet 'https://diotec.com/request/datasheet/bc846.pdf'
+PRP Description '0.1A Ic, 45V Vce, NPN Transistor, SOT-23'
+PRP Mfr 'ON Semiconductor'
+PRP MfrPN 'BC847C'
+PRP Value 'BC847C'
+TOP 0 68.450 -117.56250 90.0 N 32 2 1
+TOP 1 66.550 -117.56250 90.0 N 11 2 2
+TOP 2 67.50 -119.43750 90.0 N 2 13 3
+#
+# CMP 69
+CMP 0 86.0 -98.0 180.0 N R6 Resistor_SMD_R_0402_1005Metric ;0=1
+PRP Datasheet ''
+PRP Description 'Resistor 0R 0402'
+PRP MfrPN 'AC0402FR-070RL'
+PRP Value 'AC0402FR-070RL'
+PRP Value1 '0R'
+TOP 0 86.510 -98.0 180.0 N 6 2 1
+TOP 1 85.490 -98.0 180.0 N 44 1 2
+#
+# CMP 70
+CMP 5 99.0 -124.0 90.0 N C13 Capacitor_SMD_C_0402_1005Metric ;0=1
+PRP Datasheet ''
+PRP Description 'capacitor ceramic 100nF 50V X7R 0402'
+PRP Material 'X7R'
+PRP MfrPN 'GRM155R71H104KE14D'
+PRP Tolerance '10%'
+PRP Value 'GRM155R71H104KE14D'
+PRP Value1 '100nF'
+PRP Value2 '50V'
+TOP 0 99.0 -123.520 90.0 N 4 5 1
+TOP 1 99.0 -124.480 90.0 N 23 8 2
+#
+# CMP 71
+CMP 0 77.50 -106.750 180.0 N R23 Resistor_SMD_R_0402_1005Metric ;0=1
+PRP Datasheet ''
+PRP Description 'Resistor 220R 0402 1%'
+PRP MfrPN 'AC0402FR-07220RL'
+PRP Tolerance '1%'
+PRP Value 'AC0402FR-07220RL'
+PRP Value1 '220R'
+TOP 0 78.010 -106.750 180.0 N 42 1 1
+TOP 1 76.990 -106.750 180.0 N 8 1 2
+#
+# CMP 72
+CMP 21 56.250 -119.0 180.0 N U6 Package_TO_SOT_SMD_SOT-23-5 ;0=1
+PRP Datasheet 'https://www.ti.com/lit/ds/symlink/tps61041.pdf'
+PRP Description 'Switching regulator boost, 1MHz, Vin=1.8V..6.0V, Vout=Vin..28V, Iout=250mA, Iq=28uA'
+PRP MfrPN 'TPS61041DBVR'
+PRP Value 'TPS61041DBVR'
+TOP 0 57.38750 -119.950 180.0 N 29 2 1
+TOP 1 57.38750 -119.0 180.0 N 22 51 2
+TOP 2 57.38750 -118.050 180.0 N 50 3 3
+TOP 3 55.11250 -118.050 180.0 N 49 3 4
+TOP 4 55.11250 -119.950 180.0 N 49 4 5
+#
+# CMP 73
+CMP 2 90.250 -119.250 180.0 N C2 Capacitor_SMD_C_0805_2012Metric ;0=1
+PRP Datasheet 'https://www.murata.com/en-us/api/pdfdownloadapi?cate=luCeramicCapacitorsSMD&partno=GRM21BR61C106KE15%23'
+PRP Description 'capacitor ceramic 10uF 16V X5R 0805'
+PRP Material 'X5R'
+PRP MfrPN 'GRM21BR61C106KE15K'
+PRP Tolerance '10%'
+PRP Value 'GRM21BR61C106KE15K'
+PRP Value1 '10uF'
+PRP Value2 '16V'
+TOP 0 91.20 -119.250 180.0 N 48 2 1
+TOP 1 89.30 -119.250 180.0 N 22 52 2
+#
+# CMP 74
+CMP 2 56.250 -139.250 0 N C5 Capacitor_SMD_C_0805_2012Metric ;0=1
+PRP Datasheet 'https://www.murata.com/en-us/api/pdfdownloadapi?cate=luCeramicCapacitorsSMD&partno=GRM21BR61C106KE15%23'
+PRP Description 'capacitor ceramic 10uF 16V X5R 0805'
+PRP Material 'X5R'
+PRP MfrPN 'GRM21BR61C106KE15K'
+PRP Tolerance '10%'
+PRP Value 'GRM21BR61C106KE15K'
+PRP Value1 '10uF'
+PRP Value2 '16V'
+TOP 0 55.30 -139.250 0.0 N 5 5 1
+TOP 1 57.20 -139.250 0.0 N 22 53 2
+#

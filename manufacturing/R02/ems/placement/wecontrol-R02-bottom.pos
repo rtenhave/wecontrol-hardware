@@ -1,0 +1,9 @@
+### Footprint positions - created on 2026-12-13T22:01:31 ###
+### Printed by KiCad version 10.0.8
+## Unit = mm, Angle = deg.
+## Side : bottom
+# Ref     Val       Package                    PosX       PosY       Rot  Side
+F2        FIDUCIAL  Fiducial_1mm_Mask2mm    50.0000   -83.7500  180.0000  bottom
+F4        FIDUCIAL  Fiducial_1mm_Mask2mm   102.9623  -137.4709  180.0000  bottom
+F6        FIDUCIAL  Fiducial_1mm_Mask2mm    52.0000  -141.2500  180.0000  bottom
+## End

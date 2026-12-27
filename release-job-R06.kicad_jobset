@@ -1,0 +1,427 @@
+{
+  "jobs": [
+    {
+      "description": "",
+      "id": "6727a867-20bf-410d-a427-725ee78d158f",
+      "settings": {
+        "black_and_white": false,
+        "color_theme": "KiCad Classic",
+        "description": "",
+        "drawing_sheet": "",
+        "format": "pdf",
+        "min_pen_width": 847,
+        "output_filename": "./manufacturing/${RELEASE}/${PROJECTNAME}-${RELEASE}.pdf",
+        "page_size": "auto",
+        "pdf_hierarchical_links": true,
+        "pdf_metadata": true,
+        "pdf_property_popups": true,
+        "plot_all": true,
+        "plot_drawing_sheet": true,
+        "show_hop_over": false,
+        "use_background_color": true,
+        "variant_name": "",
+        "variant_names": []
+      },
+      "type": "sch_export_plot_pdf"
+    },
+    {
+      "description": "",
+      "id": "b7bde9f6-5e5a-4f12-b405-48f3adaf2a67",
+      "settings": {
+        "board_only": false,
+        "board_outlines_chaining_epsilon": 0.01,
+        "component_filter": "",
+        "cut_vias_in_body": false,
+        "description": "",
+        "export_board_body": true,
+        "export_components": true,
+        "export_inner_copper": false,
+        "export_pads": false,
+        "export_silkscreen": false,
+        "export_soldermask": false,
+        "export_tracks": false,
+        "export_zones": false,
+        "extra_pad_thickness": true,
+        "fill_all_vias": false,
+        "format": "step",
+        "fuse_shapes": false,
+        "has_user_origin": false,
+        "include_dnp": true,
+        "include_unspecified": true,
+        "net_filter": "",
+        "occt_format": 0,
+        "optimize_step": true,
+        "output_filename": "./manufacturing/${RELEASE}/step/${PROJECTNAME}-${RELEASE}.step",
+        "overwrite": false,
+        "subst_models": true,
+        "use_defined_origin": false,
+        "use_drill_origin": false,
+        "use_grid_origin": false,
+        "use_pcb_center_origin": false,
+        "user_origin.x": 104.6,
+        "user_origin.y": 116.6,
+        "variant": "",
+        "vrml_model_dir": "",
+        "vrml_relative_paths": false,
+        "vrml_units": "m"
+      },
+      "type": "pcb_export_3d"
+    },
+    {
+      "description": "",
+      "id": "49cdd8ee-ec61-4324-82b4-6297b5b08213",
+      "settings": {
+        "check_zones": false,
+        "compression": "none",
+        "description": "",
+        "drawing_sheet": "",
+        "output_filename": "./manufacturing/${RELEASE}/ems/odb/",
+        "precision": 6,
+        "units": "mm",
+        "variant": ""
+      },
+      "type": "pcb_export_odb"
+    },
+    {
+      "description": "",
+      "id": "fca0eb97-c25b-40e1-afeb-6d48a1bdf410",
+      "settings": {
+        "description": "",
+        "exclude_bom": false,
+        "exclude_dnp": true,
+        "exclude_footprints_with_th": false,
+        "format": "ascii",
+        "gerber_board_edge": true,
+        "negate_bottom_x": false,
+        "output_filename": "./manufacturing/${RELEASE}/ems/placement/${PROJECTNAME}-${RELEASE}.pos",
+        "side": "both",
+        "single_file": false,
+        "smd_only": false,
+        "units": "mm",
+        "use_drill_place_file_origin": true,
+        "variant": ""
+      },
+      "type": "pcb_export_pos"
+    },
+    {
+      "description": "",
+      "id": "e13ded04-bc8a-4615-b4a7-d610c2cf8823",
+      "settings": {
+        "bom_format_preset_name": "CSV",
+        "bom_preset_name": "",
+        "description": "",
+        "exclude_dnp": true,
+        "field_delimiter": ",",
+        "fields_group_by": [
+          "MfrPN"
+        ],
+        "fields_labels": [
+          "#",
+          "Qty",
+          "Reference",
+          "Value",
+          "Datasheet",
+          "Description",
+          "Assembled",
+          "Material",
+          "Mfr",
+          "MfrPN",
+          "Value1",
+          "Value2",
+          "Tolerance",
+          "Footprint"
+        ],
+        "fields_ordered": [
+          "${ITEM_NUMBER}",
+          "${QUANTITY}",
+          "Reference",
+          "__Value",
+          "__Datasheet",
+          "__Description",
+          "__Assembled",
+          "__Material",
+          "__Mfr",
+          "MfrPN",
+          "Value1",
+          "Value2",
+          "Tolerance",
+          "Footprint"
+        ],
+        "filter_string": "",
+        "group_symbols": true,
+        "keep_line_breaks": false,
+        "keep_tabs": false,
+        "output_filename": "./manufacturing/${RELEASE}/ems/bom/${PROJECTNAME}-${RELEASE}.csv",
+        "ref_delimiter": ",",
+        "ref_range_delimiter": "",
+        "sort_asc": false,
+        "sort_field": "${QUANTITY}",
+        "string_delimiter": "\"",
+        "variant_names": []
+      },
+      "type": "sch_export_bom"
+    },
+    {
+      "description": "",
+      "id": "89259d51-f8ca-4901-b656-fb7c7906f0a9",
+      "settings": {
+        "black_and_white": false,
+        "check_zones": false,
+        "create_gerber_job_file": true,
+        "crossout_dnp_footprints_on_fab_layers": true,
+        "description": "",
+        "disable_aperture_macros": false,
+        "drawing_sheet": "",
+        "drill_shape": "full",
+        "hide_dnp_footprints_on_fab_layers": false,
+        "include_netlist_attributes": true,
+        "layers": [
+          "F.Cu",
+          "In1.Cu",
+          "In2.Cu",
+          "In3.Cu",
+          "In4.Cu",
+          "In5.Cu",
+          "In6.Cu",
+          "In7.Cu",
+          "In8.Cu",
+          "In9.Cu",
+          "In10.Cu",
+          "In11.Cu",
+          "In12.Cu",
+          "In13.Cu",
+          "In14.Cu",
+          "In15.Cu",
+          "In16.Cu",
+          "In17.Cu",
+          "In18.Cu",
+          "In19.Cu",
+          "In20.Cu",
+          "In21.Cu",
+          "In22.Cu",
+          "In23.Cu",
+          "In24.Cu",
+          "In25.Cu",
+          "In26.Cu",
+          "In27.Cu",
+          "In28.Cu",
+          "In29.Cu",
+          "In30.Cu",
+          "B.Cu",
+          "F.Paste",
+          "B.Paste",
+          "F.Mask",
+          "B.Mask",
+          "Edge.Cuts"
+        ],
+        "layers_to_include_on_all_layers": [],
+        "mirror": false,
+        "negative": false,
+        "output_filename": "./manufacturing/${RELEASE}/ems/gerber",
+        "plot_drawing_sheet": false,
+        "plot_footprint_values": true,
+        "plot_pad_numbers": false,
+        "plot_ref_des": true,
+        "precision": 5,
+        "sketch_dnp_footprints_on_fab_layers": true,
+        "sketch_pads_on_fab_layers": false,
+        "subtract_solder_mask_from_silk": false,
+        "use_drill_origin": false,
+        "use_protel_file_extension": true,
+        "use_x2_format": true,
+        "variant": ""
+      },
+      "type": "pcb_export_gerbers"
+    },
+    {
+      "description": "",
+      "id": "3fe0bce5-ac02-44d8-8d54-73d973e31daf",
+      "settings": {
+        "description": "",
+        "drill_origin": "abs",
+        "excellon.combine_pth_npth": true,
+        "excellon.minimal_header": false,
+        "excellon.mirror_y": false,
+        "excellon.oval_drill_route": false,
+        "format": "gerber",
+        "generate_map": false,
+        "generate_report": false,
+        "generate_tenting": false,
+        "gerber_precision": 5,
+        "map_format": "pdf",
+        "output_dir": "./manufacturing/${RELEASE}/ems/gerber",
+        "report_filename": "",
+        "units": "in",
+        "zero_format": "decimal"
+      },
+      "type": "pcb_export_drill"
+    },
+    {
+      "description": "Generate bill of materials for openpnp",
+      "id": "fd23f2db-1884-45a0-aa5e-92fe343e28a9",
+      "settings": {
+        "bom_format_preset_name": "CSV",
+        "bom_preset_name": "",
+        "description": "",
+        "exclude_dnp": false,
+        "field_delimiter": ",",
+        "fields_group_by": [],
+        "fields_labels": [
+          "Reference",
+          "Value",
+          "Value1",
+          "Value2",
+          "Footprint",
+          "Datasheet",
+          "Description",
+          "Qty",
+          "#",
+          "Assembled",
+          "Material",
+          "Mfr",
+          "MfrPN",
+          "NotAssembled",
+          "Tolerance",
+          "MfrAlternative",
+          "MfrPNAlternative"
+        ],
+        "fields_ordered": [
+          "Reference",
+          "__Value",
+          "Value1",
+          "Value2",
+          "Footprint",
+          "__Datasheet",
+          "__Description",
+          "__${QUANTITY}",
+          "__${ITEM_NUMBER}",
+          "__Assembled",
+          "__Material",
+          "__Mfr",
+          "MfrPN",
+          "__NotAssembled",
+          "__Tolerance",
+          "__MfrAlternative",
+          "__MfrPNAlternative"
+        ],
+        "filter_string": "",
+        "group_symbols": true,
+        "keep_line_breaks": false,
+        "keep_tabs": false,
+        "output_filename": "./manufacturing/${RELEASE}/openpnp/${PROJECTNAME}_openpnp.csv",
+        "ref_delimiter": ",",
+        "ref_range_delimiter": "",
+        "sort_asc": true,
+        "sort_field": "Reference",
+        "string_delimiter": "\"",
+        "variant_names": []
+      },
+      "type": "sch_export_bom"
+    },
+    {
+      "description": "Export position data for openpnp",
+      "id": "413cf2b1-a351-4819-b16b-94856ab03369",
+      "settings": {
+        "description": "",
+        "exclude_bom": false,
+        "exclude_dnp": true,
+        "exclude_footprints_with_th": false,
+        "format": "ascii",
+        "gerber_board_edge": true,
+        "negate_bottom_x": false,
+        "output_filename": "./manufacturing/${RELEASE}/openpnp/${PROJECTNAME}.pos",
+        "side": "both",
+        "single_file": false,
+        "smd_only": true,
+        "units": "mm",
+        "use_drill_place_file_origin": true,
+        "variant": ""
+      },
+      "type": "pcb_export_pos"
+    },
+    {
+      "description": "Fetch release.sh file from release_script folder",
+      "id": "381f90d8-7ac9-4e30-8d83-491c599c1750",
+      "settings": {
+        "description": "",
+        "dest": ".",
+        "output_filename": "",
+        "overwrite": true,
+        "source": "/home/rth/projects/lib/kicad/release_script/release.sh",
+        "zero_copies_error": false
+      },
+      "type": "special_copyfiles"
+    },
+    {
+      "description": "Execute release.sh to create zip files and openpnp files",
+      "id": "c0d17c5d-03f0-4c71-85e1-70182319c3b1",
+      "settings": {
+        "command": "./release.sh ${PROJECTNAME} ${RELEASE}",
+        "description": "",
+        "ignore_exit_code": false,
+        "output_filename": "c0d17c5d-03f0-4c71-85e1-70182319c3b1.log",
+        "record_output": true
+      },
+      "type": "special_execute"
+    },
+    {
+      "description": "Create OpenPnp files",
+      "id": "33b06785-dd09-47e2-8052-521e6170606e",
+      "settings": {
+        "command": "cd ./manufacturing/${RELEASE}/openpnp && python3 /home/rth/projects/lib/kicad/release_script/create_openpnp_posfile.py ${PROJECTNAME}",
+        "description": "",
+        "ignore_exit_code": false,
+        "output_filename": "",
+        "record_output": true
+      },
+      "type": "special_execute"
+    }
+  ],
+  "meta": {
+    "version": 1
+  },
+  "outputs": [
+    {
+      "description": "Create exports",
+      "id": "e4df9706-1608-4dae-8224-c66ca933a9f9",
+      "only": [
+        "6727a867-20bf-410d-a427-725ee78d158f",
+        "b7bde9f6-5e5a-4f12-b405-48f3adaf2a67",
+        "49cdd8ee-ec61-4324-82b4-6297b5b08213",
+        "fca0eb97-c25b-40e1-afeb-6d48a1bdf410",
+        "e13ded04-bc8a-4615-b4a7-d610c2cf8823",
+        "89259d51-f8ca-4901-b656-fb7c7906f0a9",
+        "3fe0bce5-ac02-44d8-8d54-73d973e31daf",
+        "381f90d8-7ac9-4e30-8d83-491c599c1750"
+      ],
+      "settings": {
+        "output_path": "${KIPRJMOD}/"
+      },
+      "type": "folder"
+    },
+    {
+      "description": "Create zip files",
+      "id": "e4609d99-0f8a-4471-a1ec-7eef7faa01f3",
+      "only": [
+        "c0d17c5d-03f0-4c71-85e1-70182319c3b1"
+      ],
+      "settings": {
+        "output_path": "${KIPRJMOD}/"
+      },
+      "type": "folder"
+    },
+    {
+      "description": "Create OpenPnP files",
+      "id": "22312303-0d9f-4c70-aca3-636efa523fcb",
+      "only": [
+        "fd23f2db-1884-45a0-aa5e-92fe343e28a9",
+        "413cf2b1-a351-4819-b16b-94856ab03369",
+        "33b06785-dd09-47e2-8052-521e6170606e"
+      ],
+      "settings": {
+        "output_path": "${KIPRJMOD}/"
+      },
+      "type": "folder"
+    }
+  ]
+}

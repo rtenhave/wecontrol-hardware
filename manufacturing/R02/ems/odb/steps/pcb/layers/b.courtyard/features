@@ -1,0 +1,24 @@
+UNITS=MM
+#
+#Num Features
+#
+F 3
+
+#
+#Feature symbol names
+#
+$0 donut_r2550.0x2450.0
+
+#
+#Feature attribute names
+#
+
+#
+#Feature attribute text strings
+#
+#
+#Layer features
+#
+P 102.962318 -137.470886 0 P 0 8 0.0 
+P 50.0 -83.750 0 P 0 8 0.0 
+P 52.0 -141.250 0 P 0 8 0.0 

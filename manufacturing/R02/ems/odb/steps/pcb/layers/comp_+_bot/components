@@ -1,0 +1,31 @@
+UNITS=MM
+
+#
+#Feature attribute names
+#
+@0 .comp_mount_type
+
+#
+#Feature attribute text strings
+#
+# CMP 0
+CMP 25 102.962318 -137.470886 180.0 M F4 Fiducial_Fiducial_1mm_Mask2mm ;0=1
+PRP Datasheet ''
+PRP Description 'Fiducial 1mm diameter 2mm mask diameter'
+PRP Value 'FIDUCIAL'
+TOP 0 102.962318 -137.470886 180.0 M 0 26 PAD0
+#
+# CMP 1
+CMP 25 50.0 -83.750 180.0 M F2 Fiducial_Fiducial_1mm_Mask2mm ;0=1
+PRP Datasheet ''
+PRP Description 'Fiducial 1mm diameter 2mm mask diameter'
+PRP Value 'FIDUCIAL'
+TOP 0 50.0 -83.750 180.0 M 0 27 PAD0
+#
+# CMP 2
+CMP 25 52.0 -141.250 180.0 M F6 Fiducial_Fiducial_1mm_Mask2mm ;0=1
+PRP Datasheet ''
+PRP Description 'Fiducial 1mm diameter 2mm mask diameter'
+PRP Value 'FIDUCIAL'
+TOP 0 52.0 -141.250 180.0 M 0 28 PAD0
+#
